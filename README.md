@@ -10,6 +10,10 @@
   <img src="https://img.shields.io/badge/InsForge-BaaS-7c5cfc" alt="InsForge" />
 </p>
 
+<p align="center">
+  <img src="context/designs/dashboard.png" alt="JobPilot dashboard" width="100%" />
+</p>
+
 ---
 
 ## The Problem
@@ -30,6 +34,35 @@ JobPilot removes the preparation work. The agent finds the jobs, scores them int
 - 📊 **Dashboard** — Stat cards, a recent-activity feed, and analytics charts (jobs over time, match-score distribution, company-research activity), all derived from your own data.
 - 🌗 **Light & dark mode** — App-wide theming with a navbar toggle (defaults to dark), built entirely on design tokens.
 - 📈 **Product analytics** — PostHog event tracking throughout.
+
+---
+
+## Screenshots
+
+### Find Jobs — AI-scored results
+Search by title and location; every job is scored against your profile.
+
+<p align="center">
+  <img src="context/designs/find-jobs.png" alt="Find Jobs page with AI-scored results" width="100%" />
+</p>
+
+### Job Details — match reasoning & company research
+Full structured job info, skills gap analysis, and an on-demand company dossier.
+
+<p align="center">
+  <img src="context/designs/job-details.png" alt="Job details page with AI match reasoning and company research" width="100%" />
+</p>
+
+### Profile & Landing
+
+<table>
+  <tr>
+    <td width="50%"><img src="context/designs/profile.png" alt="Profile page" /></td>
+    <td width="50%"><img src="context/designs/landing-page.png" alt="Landing page" /></td>
+  </tr>
+</table>
+
+> Screenshots reflect the product design. The app also ships a dark theme (toggle in the navbar, dark by default).
 
 ---
 
