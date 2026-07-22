@@ -102,7 +102,7 @@ npm install
 
 ### 2. Configure environment
 
-Create a `.env.local` file in the project root:
+Create a `.env.local` file in the project root and ensure you add your own API keys for the respective services:
 
 ```bash
 # InsForge (backend)
